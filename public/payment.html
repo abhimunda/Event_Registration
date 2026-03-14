@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payment</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="bg"></div>
+    <main class="container">
+      <header class="header">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">₹</div>
+          <div>
+            <h1>Payment</h1>
+            <p class="sub">Complete payment to receive your token.</p>
+          </div>
+        </div>
+      </header>
+
+      <section class="card">
+        <div class="pay">
+          <div class="amount">
+            <span class="muted">Amount</span>
+            <div class="big">₹29 <span class="tiny">INR</span></div>
+          </div>
+
+          <div class="panel">
+            <p class="muted" id="upiMeta"></p>
+
+            <div class="qrWrap">
+              <div id="qr" class="qr" aria-label="UPI QR Code"></div>
+              <div class="qrInfo">
+                <div class="muted">Scan with any UPI app</div>
+                <a id="upiLinkBtn" class="btn ghost" href="#" rel="noreferrer">Open in UPI app</a>
+              </div>
+            </div>
+
+            <label class="field">
+              <span>UTR / Reference No.</span>
+              <input id="utrInput" placeholder="e.g., 318746291873" maxlength="64" />
+            </label>
+
+            <label class="checkbox">
+              <input id="paidCheck" type="checkbox" />
+              <span>I have completed the UPI payment</span>
+            </label>
+            <button id="confirmBtn" class="btn" disabled>Submit UTR for verification</button>
+            <p id="status" class="status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="tokenCard" class="card hidden">
+        <div class="token">
+          <h2>Your unique token</h2>
+          <div class="tokenBox">
+            <code id="tokenValue"></code>
+            <button id="copyBtn" class="btn ghost" type="button">Copy</button>
+          </div>
+          <div class="row">
+            <a class="btn ghost" href="/">Back to registration</a>
+            <a class="btn" href="/verify.html">Verify token</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/payment.js"></script>
+  </body>
+</html>
+

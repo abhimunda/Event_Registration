@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin – Approve Payments</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="bg"></div>
+    <main class="container">
+      <header class="header">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">A</div>
+          <div>
+            <h1>Admin – Approve Payments</h1>
+            <p class="sub">Review UTRs and approve students to generate tokens.</p>
+          </div>
+        </div>
+      </header>
+
+      <section class="card">
+        <div class="row" style="justify-content: space-between; align-items: center;">
+          <div>
+            <button id="setKeyBtn" class="btn ghost" type="button">Set / Change Admin Key</button>
+            <button id="refreshBtn" class="btn" type="button">Refresh pending</button>
+          </div>
+          <div id="adminStatus" class="status" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 style="margin-top:0;">Pending payments</h2>
+        <div class="tableWrap">
+          <table class="table" id="pendingTable">
+            <thead>
+              <tr>
+                <th>Student</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>College / Dept / Year</th>
+                <th>UTR</th>
+                <th>Created</th>
+                <th>UTR submitted</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="pendingBody">
+              <tr>
+                <td colspan="8" class="muted">No pending payments.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="/admin.js"></script>
+  </body>
+  </html>
+

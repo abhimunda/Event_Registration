@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verify Token</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="bg"></div>
+    <main class="container">
+      <header class="header">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">✓</div>
+          <div>
+            <h1>Verify Token</h1>
+            <p class="sub">Check a student's identity using their token.</p>
+          </div>
+        </div>
+      </header>
+
+      <section class="card">
+        <form id="verifyForm" class="form">
+          <label class="field">
+            <span>Token</span>
+            <input name="token" placeholder="EVT-XXXX-XXXX-XXXX" required maxlength="64" />
+          </label>
+          <div class="row">
+            <button class="btn" type="submit">Verify</button>
+            <a class="btn ghost" href="/">Back</a>
+          </div>
+          <p id="status" class="status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section id="resultCard" class="card hidden">
+        <div class="result">
+          <h2>Student details</h2>
+          <dl class="dl" id="resultDl"></dl>
+        </div>
+      </section>
+    </main>
+
+    <script src="/verify.js"></script>
+  </body>
+</html>
+

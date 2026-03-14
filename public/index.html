@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="bg"></div>
+    <main class="container">
+      <header class="header">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">E</div>
+          <div>
+            <h1>Student Registration</h1>
+            <p class="sub">Register and pay ₹29 to receive your unique token.</p>
+          </div>
+        </div>
+      </header>
+
+      <section class="card">
+        <form id="regForm" class="form" autocomplete="on">
+          <div class="grid">
+            <label class="field">
+              <span>Full name</span>
+              <input name="fullName" placeholder="e.g., Ananya Sharma" required maxlength="80" />
+            </label>
+            <label class="field">
+              <span>Email</span>
+              <input name="email" type="email" placeholder="e.g., ananya@gmail.com" required maxlength="120" />
+            </label>
+            <label class="field">
+              <span>Phone (10 digits)</span>
+              <input name="phone" inputmode="numeric" pattern="[0-9]{10}" placeholder="e.g., 9876543210" required maxlength="10" />
+            </label>
+            <label class="field">
+              <span>College</span>
+              <input name="college" placeholder="e.g., ABC College" required maxlength="120" />
+            </label>
+            <label class="field">
+              <span>Department</span>
+              <input name="department" placeholder="e.g., CSE" required maxlength="80" />
+            </label>
+            <label class="field">
+              <span>Year</span>
+              <select name="year" required>
+                <option value="" selected disabled>Select year</option>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+                <option>Other</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="row">
+            <button class="btn" type="submit">
+              <span>Proceed to payment</span>
+              <span class="pill">₹29</span>
+            </button>
+            <a class="link" href="/verify.html">Verify token</a>
+          </div>
+
+          <p id="status" class="status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <footer class="footer">
+        <span>Token is issued only after payment success.</span>
+      </footer>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
+
